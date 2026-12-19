@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROB RUN Tracker partnership proposal</title>
+<meta name="description" content="A proposal to Kefir: approval of ROB RUN Tracker, a small read-only feed, and a partnership.">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#0d0d0c">
+<meta property="og:title" content="ROB RUN Tracker: partnership proposal"><meta property="og:image" content="https://aspect8177.github.io/rob-run-tracker/img/poster.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="proposal.css">
+</head>
+<body>
+<header class="top"><div class="wrap"><a href="./"><img src="img/logo-lockup.svg" alt="ROB RUN Tracker" width="141" height="38"></a><a class="btn sm" style="margin-left:auto" href="rob-run-tracker-proposal.pdf">Download PDF</a></div></header>
+<main class="doc">
+<h1>Partnership proposal</h1>
+<p class="by">ROB RUN Tracker, for Kefir. By Aspect, 20 December 2026.</p>
+<a class="btn" href="./#video">Watch the video</a>
+<nav aria-label="Sections"><ol><li><a href="#what-we-are-asking-for">What we are asking for</a></li><li><a href="#what-the-app-does-today">What the app does today</a></li><li><a href="#what-we-want-to-add">What we want to add</a></li><li><a href="#what-we-need-access-to">What we need access to</a></li><li><a href="#how-the-app-stays-safe-and-fair">How the app stays safe and fair</a></li><li><a href="#questions-for-kefir">Questions for Kefir</a></li></ol></nav>
+<h2 id="what-we-are-asking-for">What we are asking for</h2>
+<p>We ask Kefir for written approval of ROB RUN Tracker, and for a small read-only feed of each player’s own game events.</p>
+<p>We would also like to work out a partnership. I am a Roblox game developer who wants to expand and try other things, which is why I made ROB RUN Tracker. You can see it, with a short video, at <a href="https://aspect8177.github.io/rob-run-tracker/">https://aspect8177.github.io/rob-run-tracker/</a></p>
+<p>Kefir’s help matters because the app has to read money and some other numbers from the screen. They update late: cash earned is only certain the next time the player opens the Black Market. A direct feed would make them live and accurate.</p>
+<p>ROB RUN Tracker is a fan-made stats app and overlay, like the trackers players use for Valorant and Rainbow Six Siege. It shows players how their runs went.</p>
+<p>We are asking before any public release. The <a href="https://store.steampowered.com/eula/4262460_eula_0">ROB RUN EULA</a> does not allow software that Kefir has not expressly approved.</p>
+<h2 id="what-the-app-does-today">What the app does today</h2>
+<p>Version 0.3.1 is a working Windows app. It has not been released to the public.</p>
+<table class="c2"><thead><tr><th scope="col">Part</th><th scope="col">What the player gets</th></tr></thead><tbody>
+<tr><td data-l="Part">In-game overlay</td><td data-l="What the player gets">Run time, loot grabs, boxes in the trunk, and times downed</td></tr>
+<tr><td data-l="Part">In-game dashboard</td><td data-l="What the player gets">All pages over the game with Alt + Caps Lock</td></tr>
+<tr><td data-l="Part">Overview</td><td data-l="What the player gets">Runs, survival rate, deaths, best survival streak, loot grabs, trunk boxes, time played</td></tr>
+<tr><td data-l="Part">Run history</td><td data-l="What the player gets">Every run with its length and how it ended</td></tr>
+<tr><td data-l="Part">Run card</td><td data-l="What the player gets">A timeline of one run, time as a criminal, loot, downs, time in cars, weapon and car used</td></tr>
+<tr><td data-l="Part">Weapons and cars</td><td data-l="What the player gets">Time spent with each weapon and in each car</td></tr>
+<tr><td data-l="Part">Session recap</td><td data-l="What the player gets">A summary of the play session when the game closes</td></tr>
+<tr><td data-l="Part">Screen reading (beta, off by default)</td><td data-l="What the player gets">Cash earned, cash per hour and bag value, read from the screen</td></tr>
+<tr><td data-l="Part">Player data</td><td data-l="What the player gets">Export to a file, or delete</td></tr></tbody></table>
+<p>Online profiles and leaderboards are planned. There is no server yet, and the app sends nothing online.</p>
+<p>Some counts are estimates. The game log shows that a player used a safe or a sale point, but not whether it opened or what it paid.</p>
+<h2 id="what-we-want-to-add">What we want to add</h2>
+<p>The goal is to cover every main activity in the game. Most of it needs data that the game log does not contain.</p>
+<table class="c4"><thead><tr><th scope="col">Activity</th><th scope="col">What players would see</th><th scope="col">What the app has now</th><th scope="col">Data needed from Kefir</th></tr></thead><tbody>
+<tr><td data-l="Activity">Base raids</td><td data-l="What players would see">An “under raid” alert, raids defended and lost, raids done</td><td data-l="What the app has now">Nothing</td><td data-l="Data needed from Kefir">Raid started and ended, result, whose side the player was on</td></tr>
+<tr><td data-l="Activity">Heists</td><td data-l="What players would see">Jobs by place (stores, jewelry shops, bank, police armory, art gallery, Grand Hotel), take, success rate</td><td data-l="What the app has now">Loot counts, time as a criminal</td><td data-l="Data needed from Kefir">Place name, heist started and ended, value taken</td></tr>
+<tr><td data-l="Activity">Cops and robbers</td><td data-l="What players would see">Arrests made, times arrested, bribes, loot confiscated, badge level</td><td data-l="What the app has now">Recognises the cop role</td><td data-l="Data needed from Kefir">Arrest, bribe and confiscation events, badge level</td></tr>
+<tr><td data-l="Activity">Combat</td><td data-l="What players would see">Kills, K/D, kills per weapon, what killed you</td><td data-l="What the app has now">Downs, deaths, time per weapon</td><td data-l="Data needed from Kefir">Kill and death events with weapon</td></tr>
+<tr><td data-l="Activity">Money</td><td data-l="What players would see">Cash earned per run and hour, banked, laundered, lost on death</td><td data-l="What the app has now">Beta screen reading of cash</td><td data-l="Data needed from Kefir">Own cash and bank changes, with the reason</td></tr>
+<tr><td data-l="Activity">Cargo and shipments</td><td data-l="What players would see">Cargo stolen, opened and sold, sale value</td><td data-l="What the app has now">Boxes handled and put in the trunk</td><td data-l="Data needed from Kefir">Cargo type, sold or opened, price</td></tr>
+<tr><td data-l="Activity">Production</td><td data-l="What players would see">Finish timers for labs, grow tables and cargo opening</td><td data-l="What the app has now">Workbench uses are counted, not shown</td><td data-l="Data needed from Kefir">Start and finish time of the player’s own jobs</td></tr>
+<tr><td data-l="Activity">Cars</td><td data-l="What players would see">Cars owned and lost, trunk robberies</td><td data-l="What the app has now">Time in each car</td><td data-l="Data needed from Kefir">Car gained or lost, trunk broken into</td></tr>
+<tr><td data-l="Activity">Clans and territory</td><td data-l="What players would see">Business fights won, districts held, clan totals</td><td data-l="What the app has now">Party changes are counted, not shown</td><td data-l="Data needed from Kefir">Own clan’s fights, results and territory</td></tr>
+<tr><td data-l="Activity">Progress</td><td data-l="What players would see">Notoriety, Most Wanted, jail time, battle pass, collections</td><td data-l="What the app has now">Beta screen reading of Notoriety</td><td data-l="Data needed from Kefir">Current level of each</td></tr>
+<tr><td data-l="Activity">City events</td><td data-l="What players would see">Valuable Cargo, ATM and arms stash events joined and won</td><td data-l="What the app has now">Nothing</td><td data-l="Data needed from Kefir">Event joined, result</td></tr>
+<tr><td data-l="Activity">Weekly wipe</td><td data-l="What players would see">A recap of the week and jail time earned</td><td data-l="What the app has now">Nothing</td><td data-l="Data needed from Kefir">Wipe start and end, final sentence</td></tr></tbody></table>
+<p>The raid alert would only repeat what the game already tells that player. Kefir says <a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706680688">players can install raid alerts</a> for themselves and their allies.</p>
+<p>Activities were checked against Kefir’s <a href="https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1342-what-should-i-do-after-the-intro-quests/">guide to the main paths</a>, its <a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1844115010491502">robbery targets</a> and its <a href="https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302231404">territory system</a>. Business fights and collections come from <a href="https://www.neonlightsmedia.com/blog/rob-run-clans-districts-shadow-governor">player</a> <a href="https://www.keengamer.com/articles/guides/rob-run-cargo-guide-how-to-get-sell-and-open-cargo/">guides</a>.</p>
+<h2 id="what-we-need-access-to">What we need access to</h2>
+<p>The first three items decide whether the app can be released. The others make it better.</p>
+<table class="c3 n"><thead><tr><th scope="col">#</th><th scope="col">What we need</th><th scope="col">Why</th></tr></thead><tbody>
+<tr><td data-l="#">1</td><td data-l="What we need">Written approval of the app, its overlay and its dashboard</td><td data-l="Why">The EULA requires express approval, and no player should risk a ban for using it</td></tr>
+<tr><td data-l="#">2</td><td data-l="What we need">Permission to read the game’s own log file on the player’s PC</td><td data-l="Why">All current stats come from it</td></tr>
+<tr><td data-l="#">3</td><td data-l="What we need">Confirmation that Easy Anti-Cheat will not flag the app</td><td data-l="Why">Same reason: no wrongful bans</td></tr>
+<tr><td data-l="#">4</td><td data-l="What we need">A read-only feed of the player’s own events</td><td data-l="Why">Covers the activities listed above</td></tr>
+<tr><td data-l="#">5</td><td data-l="What we need">Permission to use the ROB RUN name, item names and icons</td><td data-l="Why">Clear names instead of internal item codes</td></tr>
+<tr><td data-l="#">6</td><td data-l="What we need">Permission to read numbers from the screen</td><td data-l="Why">Only needed if money and levels are not in the feed</td></tr>
+<tr><td data-l="#">7</td><td data-l="What we need">Notice of game updates that change the log or feed</td><td data-l="Why">Keeps the stats correct after a patch</td></tr>
+<tr><td data-l="#">8</td><td data-l="What we need">A contact person, and a test server if there is one</td><td data-l="Why">Faster fixes and safe testing</td></tr></tbody></table>
+<p>The feed could be built in three ways, easiest first:</p>
+<ol><li><b>More lines in the existing log.</b> Nothing new for the player to set up.</li><li><b>A local feed on the player’s PC.</b> The game sends events to approved apps only.</li><li><b>An online API with player sign-in.</b> Needed for verified profiles, fair leaderboards and raid alerts while the player is offline.</li></ol>
+<h2 id="how-the-app-stays-safe-and-fair">How the app stays safe and fair</h2>
+<p>The app only reads. It does not change the game or play it for anyone.</p>
+<ul><li><b>Game files:</b> it never edits them. It reads the log file the game writes.</li><li><b>Game memory and network:</b> it does not read memory, inject code or watch network traffic. It asks Windows only whether the game is running, which window is in front, and whether the mouse pointer is showing.</li><li><b>Input:</b> it sends no key presses or clicks to the game.</li><li><b>Fair play:</b> it shows no enemy positions or hidden information. Kefir’s <a href="https://kefirgames.helpshift.com/hc/en/14-rob-run/faq/1408-can-i-use-crosshair-x/">overlay guidance</a> says overlays that give an unfair advantage can lead to a ban.</li><li><b>Privacy:</b> stats stay on the player’s PC. Other players’ names are not stored.</li><li><b>Screen reading:</b> it is off by default. Pictures are read on the PC and never saved or sent.</li></ul>
+<p>We will remove any feature Kefir does not want.</p>
+<h2 id="questions-for-kefir">Questions for Kefir</h2>
+<ol><li>Can you approve the app in its current form, or what must change first?</li><li>Does reading the log file count as “data gathering” under section 1(a) of the EULA?</li><li>Is an on-screen alert for raids on the player’s own base acceptable?</li><li>Which of the three ways to provide events would suit you, if any?</li><li><a href="https://dev.overwolf.com/ow-native/live-game-data-gep/supported-games/rob-run">Overwolf lists ROB RUN events</a> such as arrests, hacks and loot. Would you prefer we use that route?</li><li>May the app ever earn money, for example from ads or a supporter option? The EULA licence covers non-commercial use only.</li><li>Would you want it labelled as an official partner app, or kept as an independent fan app?</li></ol>
+</main>
+<footer><div class="wrap"><img src="img/logo-lockup.svg" alt="" width="163" height="44"><p>ROB RUN Tracker is made by a fan. It is not made, approved or sponsored by Kefir. ROB RUN, its name and its pictures belong to Kefir.</p></div></footer>
+</body>
+</html>
