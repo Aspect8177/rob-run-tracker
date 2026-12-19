@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="ROB RUN Tracker">
+<!-- ROB RUN Tracker logo option A ("Stat Run"). Colours: lime #c5fb33, ink #0d0d0c, white. For dark backgrounds. -->
+  <path d="M0 0H50L64 14V64H14L0 50Z" fill="#0d0d0c"/>
+  <path d="M7 54H19.5L23.4 36H10.9Z" fill="#ffffff"/>
+  <path d="M22 54H34.5L41.2 23H28.7Z" fill="#ffffff"/>
+  <path d="M37 54H49.5L58.8 11H46.3Z" fill="#c5fb33"/>
+</svg>
